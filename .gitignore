@@ -1,0 +1,14 @@
+config.json
+error.log
+*.log
+__pycache__/
+*.pyc
+tmp_product.jpg
+test_*.jpg
+*.ps1
+*.bat
+mercari_tool.py
+app.py
+start.bat
+templates/
+response.log
